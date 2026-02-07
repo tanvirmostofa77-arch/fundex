@@ -26,29 +26,29 @@ function About() {
 
   const milestones = [
     {
-      year: '2012',
+      year: '2024',
       title: 'Foundation',
       description: 'Fund\'ex established by former operators and investors with a shared vision for founder-first capital.',
     },
     {
-      year: '2015',
+      year: '2025',
       title: 'Global Expansion',
       description: 'Opened offices in London and Singapore, extending our reach to European and Asian markets.',
     },
     {
-      year: '2018',
+      year: '2025',
       title: 'Advisory Launch',
       description: 'Introduced strategic advisory services in response to portfolio company needs.',
     },
     {
-      year: '2020',
+      year: '2025',
       title: 'Brokerage Division',
       description: 'Established business brokerage practice to support M&A and strategic transactions.',
     },
     {
-      year: '2024',
+      year: '2025',
       title: 'Portfolio Milestone',
-      description: 'Reached 150+ portfolio companies across 12 countries with $2.4B+ AUM.',
+      description: 'Reached 5+ portfolio companies across 3 countries with $500k+ AUM.',
     },
   ];
 
@@ -100,22 +100,22 @@ function About() {
             <div className="grid grid-cols-2 gap-6">
               <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 hover:border-blue-500/50 transition-all">
                 <Building2 className="text-blue-400 mb-4" size={32} />
-                <div className="text-3xl font-light mb-1">150+</div>
+                <div className="text-3xl font-light mb-1">5+</div>
                 <div className="text-slate-400 text-sm">Portfolio Companies</div>
               </div>
               <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 hover:border-blue-500/50 transition-all">
                 <Globe2 className="text-blue-400 mb-4" size={32} />
-                <div className="text-3xl font-light mb-1">12</div>
+                <div className="text-3xl font-light mb-1">3+</div>
                 <div className="text-slate-400 text-sm">Countries</div>
               </div>
               <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 hover:border-blue-500/50 transition-all">
                 <Award className="text-blue-400 mb-4" size={32} />
-                <div className="text-3xl font-light mb-1">25+</div>
+                <div className="text-3xl font-light mb-1">5+</div>
                 <div className="text-slate-400 text-sm">Successful Exits</div>
               </div>
               <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 hover:border-blue-500/50 transition-all">
                 <Users className="text-blue-400 mb-4" size={32} />
-                <div className="text-3xl font-light mb-1">$2.4B+</div>
+                <div className="text-3xl font-light mb-1">$500k+</div>
                 <div className="text-slate-400 text-sm">Assets Under Management</div>
               </div>
             </div>

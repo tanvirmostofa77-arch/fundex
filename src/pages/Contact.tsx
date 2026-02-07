@@ -203,8 +203,8 @@ function Contact() {
                     <Phone className="text-blue-400 flex-shrink-0 mt-1" size={20} />
                     <div>
                       <div className="text-sm text-slate-400 mb-1">Main Office</div>
-                      <a href="tel:+12125551234" className="text-slate-200 hover:text-blue-400 transition-colors">
-                        +1 (212) 555-1234
+                      <a href="tel:+61 451 077 562" className="text-slate-200 hover:text-blue-400 transition-colors">
+                        +61 451 077 562
                       </a>
                     </div>
                   </div>
@@ -216,11 +216,11 @@ function Contact() {
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between">
                     <span className="text-slate-400">Monday - Friday</span>
-                    <span className="text-slate-200">9:00 AM - 6:00 PM</span>
+                    <span className="text-slate-200">9:00 AM - 5:00 PM</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-400">Saturday</span>
-                    <span className="text-slate-200">By Appointment</span>
+                    <span className="text-slate-200">By Appointment Only</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-400">Sunday</span>

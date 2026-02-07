@@ -1,5 +1,6 @@
 import { Menu, X } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import logo from '../assets/logo.png';
 
 interface HeaderProps {
   currentPage: string;
@@ -36,17 +37,17 @@ function Header({ currentPage, setCurrentPage }: HeaderProps) {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-slate-950/95 backdrop-blur-md border-b border-slate-800'
-          : 'bg-transparent'
+          ? "bg-slate-950/95 backdrop-blur-md border-b border-slate-800"
+          : "bg-transparent"
       }`}
     >
       <nav className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <button
-            onClick={() => handleNavClick('home')}
+            onClick={() => handleNavClick("home")}
             className="text-2xl font-light tracking-wider hover:opacity-70 transition-opacity"
           >
-            Fund'ex
+           <img src={logo} alt="Fund'ex" className="h-14 w-auto" />
           </button>
 
           <div className="hidden md:flex items-center space-x-1">
@@ -56,8 +57,8 @@ function Header({ currentPage, setCurrentPage }: HeaderProps) {
                 onClick={() => handleNavClick(item.id)}
                 className={`px-4 py-2 text-sm font-light tracking-wide transition-all ${
                   currentPage === item.id
-                    ? 'text-blue-400'
-                    : 'text-slate-300 hover:text-white'
+                    ? "text-blue-400"
+                    : "text-slate-300 hover:text-white"
                 }`}
               >
                 {item.name}
@@ -83,8 +84,8 @@ function Header({ currentPage, setCurrentPage }: HeaderProps) {
                 onClick={() => handleNavClick(item.id)}
                 className={`block w-full text-left px-4 py-3 text-base transition-all ${
                   currentPage === item.id
-                    ? 'text-blue-400 bg-slate-800/50'
-                    : 'text-slate-300 hover:text-white hover:bg-slate-800/30'
+                    ? "text-blue-400 bg-slate-800/50"
+                    : "text-slate-300 hover:text-white hover:bg-slate-800/30"
                 }`}
               >
                 {item.name}

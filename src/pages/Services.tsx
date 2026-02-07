@@ -1,5 +1,6 @@
 import { TrendingUp, Compass, Briefcase, ChevronRight } from 'lucide-react';
 
+
 function Services() {
   const services = [
     {
@@ -67,8 +68,8 @@ function Services() {
             Every Stage
           </h1>
           <p className="text-xl text-slate-400 leading-relaxed">
-            From inception to exit, we provide the capital, expertise, and network
-            you need to build a category-defining company.
+            From inception to exit, we provide the capital, expertise, and
+            network you need to build a category-defining company.
           </p>
         </div>
       </section>
@@ -79,7 +80,7 @@ function Services() {
             <div
               key={index}
               className={`flex flex-col ${
-                index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
+                index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
               } gap-12 items-center`}
             >
               <div className="flex-1 space-y-6">
@@ -99,13 +100,19 @@ function Services() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4">
                   {service.investmentRange && (
                     <div className="space-y-1">
-                      <div className="text-sm text-slate-500">Investment Range</div>
-                      <div className="text-slate-200">{service.investmentRange}</div>
+                      <div className="text-sm text-slate-500">
+                        Investment Range
+                      </div>
+                      <div className="text-slate-200">
+                        {service.investmentRange}
+                      </div>
                     </div>
                   )}
                   {service.timeline && (
                     <div className="space-y-1">
-                      <div className="text-sm text-slate-500">Typical Timeline</div>
+                      <div className="text-sm text-slate-500">
+                        Typical Timeline
+                      </div>
                       <div className="text-slate-200">{service.timeline}</div>
                     </div>
                   )}
@@ -124,11 +131,16 @@ function Services() {
 
               <div className="flex-1">
                 <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-8">
-                  <h3 className="text-xl font-medium mb-6 text-slate-300">What We Provide</h3>
+                  <h3 className="text-xl font-medium mb-6 text-slate-300">
+                    What We Provide
+                  </h3>
                   <ul className="space-y-4">
                     {service.features.map((feature, idx) => (
                       <li key={idx} className="flex items-start space-x-3">
-                        <ChevronRight className="text-blue-400 flex-shrink-0 mt-0.5" size={20} />
+                        <ChevronRight
+                          className="text-blue-400 flex-shrink-0 mt-0.5"
+                          size={20}
+                        />
                         <span className="text-slate-300">{feature}</span>
                       </li>
                     ))}
@@ -142,28 +154,34 @@ function Services() {
 
       <section className="py-24 px-6 lg:px-8 bg-slate-900/30">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-light mb-12 text-center">Who We Work With</h2>
+          <h2 className="text-4xl font-light mb-12 text-center">
+            Who We Work With
+          </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-8 hover:border-blue-500/50 transition-all">
               <h3 className="text-2xl font-light mb-4">Founders</h3>
               <p className="text-slate-400 leading-relaxed mb-6">
-                Ambitious entrepreneurs building scalable businesses with clear paths to market leadership.
-                We partner with those who think in decades, not quarters.
+                Ambitious entrepreneurs building scalable businesses with clear
+                paths to market leadership. We partner with those who think in
+                decades, not quarters.
               </p>
               <div className="text-sm text-slate-500">
-                Typical Profile: Pre-seed to Series B, high-growth potential, strong founding team
+                Typical Profile: Pre-seed to Series B, high-growth potential,
+                strong founding team
               </div>
             </div>
 
             <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-8 hover:border-blue-500/50 transition-all">
               <h3 className="text-2xl font-light mb-4">Investors</h3>
               <p className="text-slate-400 leading-relaxed mb-6">
-                Institutional and individual investors seeking co-investment opportunities,
-                deal flow, and strategic partnerships in high-conviction opportunities.
+                Institutional and individual investors seeking co-investment
+                opportunities, deal flow, and strategic partnerships in
+                high-conviction opportunities.
               </p>
               <div className="text-sm text-slate-500">
-                Typical Profile: Family offices, VCs, angels, strategic corporates
+                Typical Profile: Family offices, VCs, angels, strategic
+                corporates
               </div>
             </div>
           </div>
@@ -172,13 +190,15 @@ function Services() {
 
       <section className="py-24 px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-light mb-6">Let's Discuss Your Needs</h2>
+          <h2 className="text-4xl font-light mb-6">
+            Let&apos;s Discuss Your Needs
+          </h2>
           <p className="text-slate-400 text-lg mb-10 leading-relaxed">
-            Every company is unique. Share your vision, and we'll explore how Fund'ex
-            can support your journey to building something exceptional.
+            Every company is unique. Share your vision, and we'll explore how
+            Fund'ex can support your journey to building something exceptional.
           </p>
           <button className="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-all text-lg">
-            Schedule a Call
+            <a href="tel:+61451077562">Schedule a Call</a>
           </button>
         </div>
       </section>

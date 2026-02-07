@@ -1,11 +1,12 @@
 import { ArrowRight, TrendingUp, Users, Award } from 'lucide-react';
 
+
 function Home() {
   const stats = [
-    { value: '$2.4B+', label: 'Assets Under Management' },
-    { value: '150+', label: 'Portfolio Companies' },
-    { value: '12', label: 'Countries' },
-    { value: '25+', label: 'Successful Exits' },
+    { value: '$500k+', label: 'Assets Under Management' },
+    { value: '5+', label: 'Portfolio Companies' },
+    { value: '3+', label: 'Countries' },
+    { value: '5+', label: 'Successful Exits' },
   ];
 
   const highlights = [

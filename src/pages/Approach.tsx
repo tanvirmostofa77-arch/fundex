@@ -194,15 +194,15 @@ function Approach() {
               <div className="mt-10 pt-10 border-t border-slate-700">
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                   <div>
-                    <div className="text-3xl font-light text-blue-400 mb-1">15-20</div>
+                    <div className="text-3xl font-light text-blue-400 mb-1">5-10</div>
                     <div className="text-slate-400 text-sm">Active investments per year</div>
                   </div>
                   <div>
-                    <div className="text-3xl font-light text-blue-400 mb-1">100%</div>
+                    <div className="text-3xl font-light text-blue-400 mb-1">87%</div>
                     <div className="text-slate-400 text-sm">Founder-led board seats</div>
                   </div>
                   <div>
-                    <div className="text-3xl font-light text-blue-400 mb-1">8+ yrs</div>
+                    <div className="text-3xl font-light text-blue-400 mb-1">2+ yrs</div>
                     <div className="text-slate-400 text-sm">Average hold period</div>
                   </div>
                   <div>
